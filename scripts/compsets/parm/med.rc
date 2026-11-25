@@ -8,6 +8,12 @@
 mesh_file_prefix:  med
 mesh_write: false
 
+# IPE -> WAM feedback (feature/ipe_to_wam): pass IPE's O+, H+ and electron
+# density to WAM (true/false). Set from IPE_TO_WAM in the run config (default
+# false); WAM's ipe_to_wam_coupling must be switched on with it.
+#
+ipe_to_wam: ${IPE_TO_WAM}
+
 # Enclose vertical levels for 3D interpolation mesh
 # between keyword 'interpolation_levels::' and '::'.
 # If keyword is missing or commented out, levels

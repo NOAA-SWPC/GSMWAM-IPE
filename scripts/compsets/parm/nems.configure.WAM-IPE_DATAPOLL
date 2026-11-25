@@ -45,8 +45,10 @@ runSeq::
   @$data_interval_sec
     @$coupling_interval_slow_sec
       ATM -> MED :remapMethod=redist
+      IPM -> MED :remapMethod=redist
       MED
       MED -> IPM :remapMethod=redist
+      MED -> ATM :remapMethod=redist
       @$coupling_interval_fast_sec
         ATM
       @

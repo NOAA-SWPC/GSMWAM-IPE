@@ -1310,8 +1310,10 @@ if [[ $NEMS = .true. ]] ; then
   export atm_model=${atm_model:-gsm}
   export coupling_interval_fast_sec=${coupling_interval_fast_sec:-""}
   export liope=${liope:-".false."}
+  # IPE -> WAM feedback (O+, H+, Ne): mediator switch in med.rc (true/false)
+  export IPE_TO_WAM=${IPE_TO_WAM:-false}
 
-  $NLN $PARMDIR/med.rc .
+  envsubst < $PARMDIR/med.rc > med.rc
 
   envsubst < $PARMDIR/atmos.configure > atmos.configure
 
